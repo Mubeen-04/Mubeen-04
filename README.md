@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi 👋, I'm Mubeen Shaikh
 
-<!--
-**Mubeen-04/Mubeen-04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Full Stack Developer**
 
-Here are some ideas to get you started:
+💻 I build scalable web apps with **React, Node.js, and Django REST**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 About Me
+
+* 🔧 Working on **production backend systems (Django REST + PostgreSQL)**
+* ⚡ Strong focus on **React & modern frontend architecture**
+* 🔄 Built **real-time & full-stack apps (Socket.io, MERN stack)**
+* 🐛 Experienced in **debugging production issues & API design**
+* 🎯 Targeting **Frontend & Backend Developer roles**
+
+---
+
+## 🌐 Connect With Me
+
+* 💼 LinkedIn: www.linkedin.com/in/samubeen
+* 🌐 Portfolio: https://samubeen.netlify.app/
+* 📧 Email: [samubeen01@gmail.com](mailto:samubeen01@gmail.com)
+
+---
+
+⭐ *If you find my work interesting, feel free to explore my repositories!*
