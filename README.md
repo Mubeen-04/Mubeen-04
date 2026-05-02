@@ -16,6 +16,14 @@
 
 ---
 
+## 🛠️ Tech Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,django,postgres,mongodb,git,docker,aws" />
+</p>
+
+---
+
 ## 🌐 Connect With Me
 
 * 💼 LinkedIn: www.linkedin.com/in/samubeen
